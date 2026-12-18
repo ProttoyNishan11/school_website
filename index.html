@@ -1,65 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Homepage</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover Greenfield School & College, our learning community, school news, departments and admission information.">
+<meta name="theme-color" content="#103f5c">
+<title>Home | Greenfield School &amp; College</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-
-    <!-- Header Section -->
-    <header>
-        <h1>Greenfield School & College</h1>
-        <nav>
-            <a href="index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="departments.html">Departments</a>
-            <a href="#admissions">Admissions</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
-
-    <!-- Hero Section with Background Image -->
-    <div class="hero">
-        <h1>Welcome to <br>GREENFIELD SCHOOL & COLLEGE
-        </br> </h1>
-        <p>Empowering students for a better future</p>
-        <button>Learn More</button>
-    </div>
-
-    <!-- Image Slider Section -->
-    <div class="slider">
-        <div class="slides">
-            <img src="new-stu-2.jpg" alt="Image 1">
-            <img src="new-stu-3.jpg" alt="Image 2">
-        </div>
-        <button class="prev" onclick="changeSlide(-1)">❮</button>
-        <button class="next" onclick="changeSlide(1)">❯</button>
-    </div>
-
-    <!-- News and Events Section -->
-    <div class="section news">
-        <h2>News & Events</h2>
-        <div class="card">
-            <img src="news2.jpg" alt="Latest News" class="card-image">
-            <h3>Latest News</h3>
-            <p>Stay updated with the latest news from our university.</p>
-        </div>
-        <div class="card">
-            <img src="nwes.jpg" alt="Upcoming Events" class="card-image">
-            <h3>Upcoming Events</h3>
-            <p>Don't miss out on our upcoming events and activities.</p>
-        </div>
-    </div>
-
-    <!-- Footer Section -->
-    <footer class="footer">
-        <p>Contact Us | Follow us on Social Media</p>
-    </footer>
-
-    <script src="script.js"></script> <!-- Link to JavaScript file -->
-</body>
-</html>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header"><div class="container header-inner">
+<a class="brand" href="index.html" aria-label="Greenfield School and College home"><span class="brand-mark" aria-hidden="true">G</span><span>Greenfield <strong>School &amp; College</strong></span></a>
+<nav class="primary-nav" aria-label="Main navigation"><a class="nav-link" href="index.html" aria-current="page">Home</a><a class="nav-link" href="about.html">About</a><a class="nav-link" href="departments.html">Departments</a><a class="nav-link" href="admissions.html">Admissions</a><a class="nav-link" href="contact.html">Contact</a></nav>
+</div></header>
+<main id="main-content"><section class="hero"><div class="container hero-content">
+<p class="eyebrow">A place to learn and grow</p>
+<h1>Welcome to <span>Greenfield School &amp; College</span></h1>
+<p class="hero-copy">Encouraging curiosity, building confidence and helping every learner take the next step.</p>
+<div class="hero-actions"><a class="button button-light" href="about.html">Discover our school</a><a class="button button-outline" href="admissions.html">Admission information</a></div>
+</div></section>
+<section class="section" aria-labelledby="moments-title"><div class="container">
+<div class="section-heading"><p class="eyebrow">Life at Greenfield</p><h2 id="moments-title">Moments from our school</h2><p>A glimpse of the students and activities that make up our school community.</p></div>
+<div class="slider" data-slider role="region" aria-roledescription="carousel" aria-label="School photographs">
+<div class="slider-viewport">
+<article class="slide is-active" data-slide><img src="new-stu.jpg" alt="Students at Greenfield School and College" fetchpriority="high"><div class="slide-caption"><h3>Learning together</h3><p>Every day is an opportunity to discover something new.</p></div></article>
+<article class="slide" data-slide hidden><img src="new-stu-2.jpg" alt="Students taking part in school life" loading="lazy"><div class="slide-caption"><h3>Growing as a community</h3><p>Learning is strengthened by teamwork and shared experiences.</p></div></article>
+<article class="slide" data-slide hidden><img src="new-stu-3.jpg" alt="A moment from student life" loading="lazy"><div class="slide-caption"><h3>Making memories</h3><p>School life is about lessons, friendships and new experiences.</p></div></article>
+</div>
+<div class="slider-controls"><button class="icon-button" type="button" data-slide-prev aria-label="Show previous photograph">&#10094;</button><div class="slider-dots" data-slide-dots aria-label="Choose a photograph"></div><button class="icon-button" type="button" data-slide-next aria-label="Show next photograph">&#10095;</button><button class="text-button" type="button" data-slide-toggle aria-pressed="false">Pause slideshow</button></div>
+<p class="visually-hidden" data-slide-status aria-live="polite" aria-atomic="true"></p>
+</div></div></section>
+<section class="section section-soft" aria-labelledby="updates-title"><div class="container">
+<div class="section-heading section-heading-row"><div><p class="eyebrow">What's happening</p><h2 id="updates-title">News &amp; events</h2></div><a class="text-link" href="contact.html">Get in touch <span aria-hidden="true">&#8594;</span></a></div>
+<div class="card-grid card-grid-two">
+<article class="content-card"><img class="card-image" src="news2.jpg" alt="School news and announcements" loading="lazy"><div class="card-body"><p class="card-kicker">School updates</p><h3>Latest news</h3><p>Check this space for announcements and updates from the school community.</p></div></article>
+<article class="content-card"><img class="card-image" src="nwes.jpg" alt="School activities and events" loading="lazy"><div class="card-body"><p class="card-kicker">Community</p><h3>Upcoming events</h3><p>Event dates and details will be shared here when they are confirmed.</p></div></article>
+</div></div></section>
+<section class="section" aria-labelledby="explore-title"><div class="container">
+<div class="section-heading"><p class="eyebrow">Explore Greenfield</p><h2 id="explore-title">A school community built around learning</h2></div>
+<div class="card-grid card-grid-three">
+<article class="info-card"><span class="info-number" aria-hidden="true">01</span><h3>Our school</h3><p>Learn about our approach, community and the values that guide our work.</p><a class="text-link" href="about.html">About us <span aria-hidden="true">&#8594;</span></a></article>
+<article class="info-card"><span class="info-number" aria-hidden="true">02</span><h3>Departments</h3><p>Explore the academic areas currently featured on this website.</p><a class="text-link" href="departments.html">View departments <span aria-hidden="true">&#8594;</span></a></article>
+<article class="info-card"><span class="info-number" aria-hidden="true">03</span><h3>Admissions</h3><p>Find general guidance on the admissions information available here.</p><a class="text-link" href="admissions.html">Admission information <span aria-hidden="true">&#8594;</span></a></article>
+</div></div></section>
+<section class="callout"><div class="container callout-inner"><div><p class="eyebrow">Have a question?</p><h2>We would be glad to hear from you.</h2><p>Visit the contact page for information about getting in touch with the school.</p></div><a class="button button-light" href="contact.html">Contact the school</a></div></section></main>
+<footer class="site-footer"><div class="container footer-inner">
+<a class="footer-brand" href="index.html">Greenfield School &amp; College</a>
+<p>&copy; <span data-current-year>2026</span> Greenfield School &amp; College. All rights reserved.</p>
+<a href="#main-content" class="back-to-top">Back to top &#8593;</a>
+</div></footer>
+</body></html>
